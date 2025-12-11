@@ -1,6 +1,6 @@
 {
   "name": "todo-app",
-  "homepage": "https://Ryuyuu.github.io/Todo",
+  "homepage": "https://Ryuyuu.github.io/todo-list",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeplyo": "npm run build",
-    "deploy" : "gh-pages "
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
